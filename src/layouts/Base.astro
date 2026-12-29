@@ -35,6 +35,8 @@ const sectionNames: Record<string, { zh: string; en: string }> = {
   examples: { zh: '案例库', en: 'Examples' },
   community: { zh: '社区', en: 'Community' },
   about: { zh: '关于', en: 'About' },
+  terms: { zh: '用户协议', en: 'Terms of Use' },
+  privacy: { zh: '隐私政策', en: 'Privacy Policy' },
 };
 if (pathSegments.length > 0) {
   const section = pathSegments[pathSegments[0] === 'en' ? 1 : 0];
@@ -160,6 +162,10 @@ const breadcrumbJsonLd = {
         <a href={locale === 'en' ? '/en/community' : '/community'}>参与贡献</a>
         ·
         <a href="https://github.com/lj22503/diaolong-skill/blob/main/LICENSE" target="_blank">MIT License</a>
+        ·
+        <a href={locale === 'en' ? '/en/terms' : '/terms'}>{locale === 'en' ? 'Terms of Use' : '用户协议'}</a>
+        ·
+        <a href={locale === 'en' ? '/en/privacy' : '/privacy'}>{locale === 'en' ? 'Privacy Policy' : '隐私政策'}</a>
       </p>
     </div>
   </footer>

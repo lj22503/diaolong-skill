@@ -1,0 +1,120 @@
+---
+import Base from '../../layouts/Base.astro';
+---
+
+<Base
+  title="Privacy Policy | DragonCraft"
+  description="DragonCraft Privacy Policy: no accounts or forms, no analytics scripts, and how access logs, email contact, local tools, and external links are handled."
+  locale="en"
+>
+  <div class="page-header">
+    <p class="legal-eyebrow">LEGAL · DragonCraft</p>
+    <h1>Privacy Policy</h1>
+    <p class="legal-meta">Effective: December 29, 2026 · Last updated: December 29, 2026</p>
+  </div>
+
+  <div class="page-content">
+    <article class="legal-body">
+      <p>
+        DragonCraft (diaolong.mangofolio.com, the "Site") is operated by Ran Bing (燃冰). We respect your privacy.
+        This policy explains what information the Site involves, why, how it is used, and what rights you have.
+      </p>
+
+      <h2>1. Information We Involve</h2>
+      <p>
+        The Site is a free, open static content site with <strong>no registration, login, comments, contact forms, or paid accounts</strong>.
+        During normal visits, only the following is involved:
+      </p>
+      <ul>
+        <li><strong>Access logs</strong>: our hosting provider Vercel records standard IP address, browser type, requested page, and access time for operation, security, and troubleshooting;</li>
+        <li><strong>Information you send voluntarily</strong>: only when you email us or leave a GitHub Issue do we receive the email address and content you choose to provide, in order to reply.</li>
+      </ul>
+      <p>
+        We <strong>do not collect</strong> payment details, identity documents, precise geolocation, address books, account passwords, or any personal identity information.
+      </p>
+
+      <h2>2. How Information Is Used</h2>
+      <ul>
+        <li>To keep the Site running, troubleshoot faults, and prevent abuse;</li>
+        <li>To reply to emails or GitHub messages you send us.</li>
+      </ul>
+      <p>
+        We <strong>do not sell</strong> personal information, <strong>do not use</strong> it for third-party marketing or advertising profiling, and <strong>do not link</strong> access logs to your real identity.
+      </p>
+
+      <h2>3. Local Storage and On-Site Tools</h2>
+      <p>
+        The Site uses no cookies and does not use localStorage, sessionStorage, or similar browser storage to save personal information.
+        On-site tools (such as the narrative personality test) run entirely in your browser; answers are not uploaded to any server. The mobile menu toggle applies only to the current page and leaves no record after closing.
+      </p>
+
+      <h2>4. Analytics and Third-Party Tracking</h2>
+      <p>
+        The Site currently <strong>does not use analytics, advertising, or third-party tracking scripts</strong>, and operates no self-hosted behavioral reporting endpoint.
+        The hosting provider may still record necessary access logs at the edge for security and performance; that processing is governed by Vercel's privacy policy.
+      </p>
+
+      <h2>5. Third Parties and External Links</h2>
+      <ul>
+        <li>The Site is hosted on <strong>Vercel</strong>; platform log processing follows Vercel's privacy policy;</li>
+        <li>
+          Outbound links mainly point to <strong>GitHub</strong> repositories and Issues, and the <strong>Zsxq</strong> community "DragonCraft Narrative Lab".
+          Following them leaves the Site; those platforms handle information under their own policies, and the Site does not send your information to them.
+        </li>
+      </ul>
+
+      <h2>6. Data Security and Storage</h2>
+      <p>
+        Access logs are protected by our hosting provider according to industry standards. We take reasonable organizational and technical measures against unauthorized access, but internet transmission cannot be guaranteed absolutely secure.
+      </p>
+
+      <h2>7. Your Rights</h2>
+      <ul>
+        <li><strong>Access and deletion</strong>: to access or delete information you voluntarily sent by email, contact us using the details below and we will handle the request within a reasonable period;</li>
+        <li><strong>Clear local data</strong>: clear site data or cache in your browser settings; the Site stores no accounts or form entries, so no account deletion step is needed.</li>
+      </ul>
+
+      <h2>8. Content and Disclaimer</h2>
+      <p class="legal-note">
+        Narrative skill is a supporting capability and does not replace professional writing training; Site content does not constitute legal, medical, psychological, investment, or other professional advice, and no outcome is guaranteed.
+      </p>
+      <p>
+        Ensure that individuals depicted in case stories have given informed consent, and fact-check any content generated with our methods.
+        The Site is not liable for any direct or indirect loss arising from use of its content.
+      </p>
+
+      <h2>9. Policy Updates</h2>
+      <p>
+        We may update this policy from time to time. Material changes will be indicated by the update date on this page; continued use constitutes acceptance of the revised policy.
+      </p>
+
+      <h2>10. Contact</h2>
+      <p>
+        Operator: Ran Bing (燃冰). For questions, suggestions, or requests about privacy, email
+        <a href="mailto:lj22503@qq.com">lj22503@qq.com</a>,
+        or leave a message via <a href="https://github.com/lj22503/diaolong-skill/issues" target="_blank" rel="noopener">GitHub Issues</a>;
+        you may also read the <a href="/en/terms">Terms of Use</a>.
+      </p>
+    </article>
+  </div>
+</Base>
+
+<style>
+  .legal-eyebrow { font-size: 0.75rem; letter-spacing: 0.08em; color: var(--accent); margin-bottom: 8px; }
+  .legal-meta { font-size: 0.88rem; color: var(--text-muted); }
+  .legal-body { max-width: 720px; font-size: 0.98rem; line-height: 1.9; }
+  .legal-body h2 {
+    font-family: var(--font-serif);
+    font-size: 1.25rem;
+    font-weight: 600;
+    margin: 2em 0 0.8em;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+  .legal-body p { margin-bottom: 0.9em; }
+  .legal-body ul, .legal-body ol { margin: 0.6em 0 1em 1.4em; }
+  .legal-body li { margin-bottom: 0.45em; }
+  .legal-body a { color: var(--accent); text-decoration: underline; text-underline-offset: 2px; }
+  .legal-body a:hover { color: var(--accent-hover); }
+  .legal-note { border-left: 3px solid var(--accent); background: var(--bg-secondary); padding: 14px 16px; border-radius: 0 var(--radius) var(--radius) 0; margin: 1.2em 0; font-size: 0.94rem; }
+</style>

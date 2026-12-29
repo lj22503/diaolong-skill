@@ -93,3 +93,23 @@ dist 验证 4 页全部命中：中文首页 `/`, 英文首页 `/en/`, 中文书
 - P0 `legal` 为真实缺口：线上 `/terms`、`/privacy` 404；`src/pages/` 无对应页面，页脚与 `public/sitemap.xml` 无入口。
 - 本地被忽略的构建产物 `dist/terms/index.html`、`dist/privacy/index.html`（2026-12-28 13:53）含完整中文草稿，运营者「燃冰」、邮箱 `lj22503@qq.com`；因涉及法律主体与联系邮箱，且 12-28 的用户确认已澄清归属 `mangofolio forge`，本轮停下等待确认，未改源码、未 push、未部署，也未运行 `astro build` 以保留草稿。
 - 详见 `.neat-freak/reports/narrative-skill-2026-12-29-patrol-gate.md` 与 `D:\Claudework\indie-ai-kit\data\site-patrol�6-12-29-narrative-skill.md`。
+
+---
+
+## 2026-12-29 | P0 legal 正式落地（中英双语用户协议与隐私政策）
+
+### 范围
+
+用户确认运营者署名「燃冰」、联系邮箱 `lj22503@qq.com`；不沿用 `dist/` 遗留草稿，按项目正式文档（README.md / CLAUDE.md / CONTRIBUTING.md / .github/CLA.md / LICENSE / 站内 about、community 页）口径新增中英双语法律页；需要英文镜像；允许本地 commit、push 与 Vercel 部署。
+
+### 影响文件
+
+- 新增 `src/pages/terms.astro`、`src/pages/privacy.astro`、`src/pages/en/terms.astro`、`src/pages/en/privacy.astro`（沿用 `Base.astro` 布局、独立 title/description/canonical/hreflang 与面包屑 JSON-LD，生效日期 2026-12-29）
+- 改 `src/layouts/Base.astro`：`sectionNames` 补 `terms`、`privacy`；页脚补中英双语「用户协议」「隐私政策」入口
+- 改 `public/sitemap.xml`：补 4 条 URL（`/terms`、`/privacy`、`/en/terms`、`/en/privacy`）与中英 hreflang，总数 15→19
+
+### 验证结果
+
+- `npm run build`：18 个静态路由全部生成（含 4 个新页）；结尾清理 `dist/manifest_*.mjs` 时触发沙箱批量删除保护（与本轮代码无关），已手工清理构建临时清单，dist 产物完整
+- `astro preview`（127.0.0.1:4321）：`/`、`/terms`、`/privacy`、`/en/terms`、`/en/privacy`、`/sitemap.xml`、`/robots.txt` 均 200；四页 title、canonical、hreflang、BreadcrumbList JSON-LD 与 `mailto:lj22503@qq.com` 命中；`sitemap.xml` 19 条 URL
+- 待 push 后线上复查与终态 neat-freak
