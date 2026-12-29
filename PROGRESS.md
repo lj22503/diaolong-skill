@@ -113,3 +113,8 @@ dist 验证 4 页全部命中：中文首页 `/`, 英文首页 `/en/`, 中文书
 - `npm run build`：18 个静态路由全部生成（含 4 个新页）；结尾清理 `dist/manifest_*.mjs` 时触发沙箱批量删除保护（与本轮代码无关），已手工清理构建临时清单，dist 产物完整
 - `astro preview`（127.0.0.1:4321）：`/`、`/terms`、`/privacy`、`/en/terms`、`/en/privacy`、`/sitemap.xml`、`/robots.txt` 均 200；四页 title、canonical、hreflang、BreadcrumbList JSON-LD 与 `mailto:lj22503@qq.com` 命中；`sitemap.xml` 19 条 URL
 - 待 push 后线上复查与终态 neat-freak
+
+### 2026-12-29 线上复查（已闭环）
+
+- commit `e64ff72` 已 push origin main，Vercel 部署完成；线上 `/terms`、`/privacy`、`/en/terms`、`/en/privacy`、`/sitemap.xml` 均 200。
+- 同一规则模块复查：56→61 分、10/18→11/18、`fixed=[legal]`、`added=[]`，P0 清零；终态 neat-freak 报告见 `.neat-freak/reports/narrative-skill-2026-12-29-legal-final.md`。
