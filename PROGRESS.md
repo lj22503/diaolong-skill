@@ -83,3 +83,13 @@ dist 验证 4 页全部命中：中文首页 `/`, 英文首页 `/en/`, 中文书
 - [ ] Google Rich Results Test 验证主页 4 段 JSON-LD 全部识别
 - [ ] 验证 6 个内页 description / canonical 不重复
 - [ ] 检查面包屑在 `/book` `/skills` `/tools` 等页可见
+---
+
+## 2026-12-29 | 站点巡检（P0 legal 确认闸门，未改代码）
+
+依据 `D:\Claudework\indie-ai-kit\skills\site-fix\SKILL.md` 对 https://diaolong.mangofolio.com 体检：56 分 / 10/18，P0 1（`legal`）、P1 3（`refund` / `money-path` / `analytics`）、P2 3（`domain` / `retention` / `content`）。
+
+- 排除：`money-path` 为全站免费既有商业决策，非技术缺口；`domain` 属 DNS/平台层。
+- P0 `legal` 为真实缺口：线上 `/terms`、`/privacy` 404；`src/pages/` 无对应页面，页脚与 `public/sitemap.xml` 无入口。
+- 本地被忽略的构建产物 `dist/terms/index.html`、`dist/privacy/index.html`（2026-12-28 13:53）含完整中文草稿，运营者「燃冰」、邮箱 `lj22503@qq.com`；因涉及法律主体与联系邮箱，且 12-28 的用户确认已澄清归属 `mangofolio forge`，本轮停下等待确认，未改源码、未 push、未部署，也未运行 `astro build` 以保留草稿。
+- 详见 `.neat-freak/reports/narrative-skill-2026-12-29-patrol-gate.md` 与 `D:\Claudework\indie-ai-kit\data\site-patrol�6-12-29-narrative-skill.md`。
